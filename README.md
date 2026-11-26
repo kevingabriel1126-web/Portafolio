@@ -19,22 +19,6 @@ Portafolio web personal hecho con **HTML, CSS y JavaScript**, sin librerías. Pr
 | Interacción | JavaScript puro |
 | Diseño | Figma |
 
-## Estructura del repositorio
-
-```
-portafolio-kevin-gonzalez/
-├── index.html
-├── css/
-│   └── styles.css
-├── js/
-│   └── main.js
-├── assets/
-│   ├── CV_Kevin_Gonzalez.pdf
-│   └── img/
-├── docs/
-│   └── Documentacion.docx
-└── README.md
-```
 
 ## Cómo verlo
 
