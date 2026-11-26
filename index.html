@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kevin Gonzalez · Portafolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Instrument+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Principal">
+<a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#habilidades">Habilidades</a><a href="#experiencia">Experiencia</a><a href="#cv">CV</a><a href="#contacto">Contacto</a>
+</nav>
+
+<header class="hero">
+<h1>Kevin Gonzalez</h1>
+<svg viewBox="0 0 340 14" aria-hidden="true"><path d="M2 9 C60 2, 110 13, 170 7 S280 3, 338 8" fill="none" stroke="var(--red)" stroke-width="4" stroke-linecap="round"/></svg>
+<p>Técnico en Programación en curso, de Banfield. Armo sitios y aplicaciones con HTML, CSS, JavaScript, Node.js y bases de datos.</p>
+<div class="btns"><a class="btn fill" href="#proyectos">Ver proyectos</a><a class="btn" href="#contacto">Contactarme</a></div>
+</header>
+
+<section id="sobre-mi">
+<h2>Sobre mí</h2>
+<div class="about">
+<div>
+<p>Estudio Técnico en Programación en la Escuela Secundaria Técnica. Me interesa construir cosas que se usen de verdad, desde la base de datos hasta la pantalla.</p>
+<p>Quiero formar parte de un buen equipo, crecer profesionalmente y cumplir con las tareas de forma responsable y eficiente. Vengo de trabajar atendiendo al público, así que sé tratar con clientes y organizar el trabajo.</p>
+</div>
+<ul class="facts">
+<li><b>Ubicación</b>Banfield</li>
+<li><b>Estudios</b>Técnico en Programación (en curso)</li>
+<li><b>Idiomas</b>Español, inglés básico</li>
+</ul>
+</div>
+</section>
+
+<section id="proyectos">
+<h2>Proyectos</h2>
+<div id="lista">
+<article class="proj open">
+<button aria-expanded="true"><h3>Nexo Tech</h3><span class="tag">HTML, Node.js y SQL Server</span></button>
+<div class="more"><figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/nexo-tech.jpg" alt="Portada de la tienda Nexo Tech con el buscador, el menú de categorías y un banner de celulares" loading="lazy"></figure><p>Proyecto grupal: tienda online de electrónica con 45 productos, buscador, filtros, favoritos, carrito y pago simulado. Incluye un panel de empleados con roles para ver informes de ventas, cambiar el estado de los pedidos, cargar stock y modificar precios. Tiene 14 pruebas automáticas del servidor.</p>
+<ul class="chips"><li>SQL Server</li><li>Node.js</li><li>JavaScript</li><li>HTML</li></ul>
+<p><a href="https://github.com/kevingabriel1126-web/Nexo-Tech" target="_blank" rel="noopener">Ver repositorio</a></p></div>
+</article>
+<article class="proj">
+<button aria-expanded="false"><h3>Kiosco22</h3><span class="tag">Node.js, Express y MySQL</span></button>
+<div class="more"><figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/kiosco22.jpg" alt="Pantalla de inicio de sesión de Kiosco22 con usuario, contraseña y botón de registro" loading="lazy"></figure><p>Sistema para un kiosco: inicio de sesión con roles (administrador, empleado y cliente), registro y recuperación de contraseña, altas, bajas y modificaciones de productos y usuarios, y una página de ventas con carrito.</p>
+<ul class="chips"><li>Node.js</li><li>Express</li><li>MySQL</li><li>JavaScript</li><li>HTML</li><li>CSS</li></ul>
+<p><a href="https://github.com/kevingabriel1126-web/kiosco" target="_blank" rel="noopener">Ver repositorio</a></p></div>
+</article>
+<article class="proj">
+<button aria-expanded="false"><h3>Este portafolio</h3><span class="tag">HTML, CSS y JS</span></button>
+<div class="more"><figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/portafolio.jpg" alt="Portada de este portafolio con el nombre Kevin Gonzalez" loading="lazy"></figure><p>Mi sitio personal, hecho a mano con HTML, CSS y JavaScript, sin librerías.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<p><a href="#">Ver demo</a></p></div>
+</article>
+<article class="proj">
+<button aria-expanded="false"><h3>Página de la escuela</h3><span class="tag">HTML y CSS</span></button>
+<div class="more"><figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/pagina-escuela.jpg" alt="Portada de la página de la escuela con el menú, el mensaje de bienvenida y el botón de inscripciones" loading="lazy"></figure><p>Página web de la escuela E.E.S.T. N°7 Manuel Sadosky. Como era una página estática, se hizo solo con HTML y CSS. Tiene menú de hamburguesa: usa un label y un botón que aparecen cuando la pantalla se achica o en celulares.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li></ul>
+<p><a href="https://github.com/kevgon08/pagina-escuela" target="_blank" rel="noopener">Ver repositorio</a></p></div>
+</article>
+<article class="proj">
+<button aria-expanded="false"><h3>Mundial</h3><span class="tag">HTML, CSS y JavaScript</span></button>
+<div class="more"><figure class="shot"><div class="bar"><i></i><i></i><i></i></div><img src="assets/img/mundial.jpg" alt="Página de los Mundiales FIFA 1930 a 2022 con buscador por año, filtros por campeón y por sede, y el resultado de 1930" loading="lazy"></figure><p>Página con la historia de los Mundiales FIFA de 1930 a 2022, con buscador por año y filtros por campeón y por sede. Usa un módulo de repetición para mostrar la sede, los resultados, el campeón, el subcampeón y demás datos: si se modifica el módulo, cambian automáticamente todas las secciones que lo usan.</p>
+<p>Fue una de mis primeras páginas con JavaScript, por eso el diseño no es lo más logrado visualmente.</p>
+<ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+<p><a href="https://github.com/kevgon08/mundial" target="_blank" rel="noopener">Ver repositorio</a></p></div>
+</article>
+</div>
+</section>
+
+<section id="habilidades">
+<h2>Habilidades</h2>
+<div class="skills">
+<div><h3>Front-end</h3><ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Visual Basic</li></ul></div>
+<div><h3>Back-end y datos</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>SQL Server</li><li>MySQL</li><li>SQL</li></ul></div>
+<div><h3>Personales</h3><ul class="chips"><li>Atención al cliente</li><li>Trabajo en equipo</li><li>Control de stock</li><li>Comunicación</li></ul></div>
+</div>
+</section>
+
+<section id="experiencia" class="exp">
+<h2>Experiencia</h2>
+<h3>Atención al cliente y tareas de kiosco</h3>
+<p>Kiosco el Pila, ene 2024 a jul 2026</p>
+<ul><li>Atención al cliente y ventas.</li><li>Reposición y organización de mercadería.</li><li>Compra y abastecimiento de productos.</li><li>Colocación y actualización de precios.</li><li>Control y organización del stock.</li></ul>
+<h3>Ayudante de bartender y mesero</h3>
+<p>Empresa Malafiesta, desde ago 2025</p>
+<ul><li>Preparación de coctelería básica y manejo de bebidas.</li><li>Armado y desmontado de la barra.</li><li>Limpieza y organización de utensilios.</li></ul>
+</section>
+
+<section id="cv">
+<h2>Currículum</h2>
+<div class="cv"><p>Mi CV con estudios, proyectos y datos de contacto.</p><a class="btn fill ico" id="cvbtn" href="assets/CV_Kevin_Gonzalez.pdf" download aria-label="Descargar CV (PDF)" title="Descargar CV (PDF)"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v3h16v-3"/></svg></a></div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Escribime o encontrame en estas redes.</p>
+<div class="btns">
+<div class="mail"><span>kevinngonzalez1126@gmail.com</span><button class="btn fill ico" id="copiar" type="button" data-mail="kevinngonzalez1126@gmail.com" aria-label="Copiar correo" title="Copiar correo"><svg class="st" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg></button></div>
+<a class="btn ico" href="https://www.linkedin.com/in/kevin-gonzalez-602b10226" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+<a class="btn ico" href="https://github.com/kevingabriel1126-web" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+</section>
+<footer>© 2026 Kevin Gonzalez</footer>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
